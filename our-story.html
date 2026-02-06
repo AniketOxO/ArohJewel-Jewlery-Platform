@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Adorn — Our Story</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="our-story.css">
+</head>
+<body>
+  <header class="site-header subtle">
+    <a class="home-link" href="index.html" aria-label="Back to homepage">
+      <svg class="logo" width="56" height="56" viewBox="0 0 100 100" aria-hidden="true">
+        <circle cx="50" cy="50" r="40" fill="#f9efe6" stroke="#b48a56" stroke-width="2"/>
+        <text x="50" y="58" text-anchor="middle" font-family="'Cormorant Garamond', serif" font-size="30" fill="#8a5f34">A</text>
+      </svg>
+    </a>
+  </header>
+  <button id="cartButton" class="cart-button" aria-label="Open cart" style="position:fixed;right:20px;top:18px;z-index:1400">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 3h2l.4 2M7 13h10l4-8H5.4" stroke="#8a5f34" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span id="cartCount" class="cart-count">0</span>
+  </button>
+
+  <main class="our-story">
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Craft & Inheritance</p>
+          <h1 class="hero-title">Crafted with Grace, Worn with Royalty</h1>
+          <p class="lead">Born from atelier light and a grandmother's jewel box, our house blends centuries-old techniques with delicate contemporary sensibility.</p>
+        </div>
+
+        <figure class="hero-portrait" aria-hidden="true">
+          <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='520' height='640'><rect width='100%' height='100%' fill='%23fbf3f1'/><text x='50%' y='50%' font-size='18' text-anchor='middle' fill='%23d8c7be' font-family='Montserrat'>Artisan Portrait</text></svg>" alt="Artisan portrait">
+          <div class="gold-frame"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="story section">
+      <div class="container">
+        <article class="narrative reveal">
+          <h2>Our Beginning</h2>
+          <p>In a small studio lined with silk and the soft scent of rosewater, our founder learned to hand-set stones beneath a lamp passed down through generations. Each piece begins with a story — a memory, a moment, a letter pressed between pages — and is shaped with meticulous, patient hands.</p>
+
+          <p>We honor heritage techniques: hand engraving, low-heat soldering, hand-burnished finishes, and knotting each pearl with care. The result is jewelry that reads like a poem — quiet, deliberate, and imbued with warmth.</p>
+        </article>
+
+        <div class="artisan-grid">
+          <figure class="artisan reveal" tabindex="0" data-name="Maya" data-bio="Lead Bench Jeweler — Maya apprenticed in Florence and specializes in hand engraving.">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='320'><rect width='100%' height='100%' fill='%23fbf3f1'/><text x='50%' y='50%' font-size='16' text-anchor='middle' fill='%23d8c7be' font-family='Montserrat'>Maya</text></svg>" alt="Maya">
+            <figcaption>
+              <strong>Maya</strong>
+              <span>Lead Bench Jeweler</span>
+            </figcaption>
+          </figure>
+
+          <figure class="artisan reveal" tabindex="0" data-name="Elise" data-bio="Pearl Specialist — Elise curates and knots each pearl to last generations.">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='320'><rect width='100%' height='100%' fill='%23fbf3f1'/><text x='50%' y='50%' font-size='16' text-anchor='middle' fill='%23d8c7be' font-family='Montserrat'>Elise</text></svg>" alt="Elise">
+            <figcaption>
+              <strong>Elise</strong>
+              <span>Pearl Specialist</span>
+            </figcaption>
+          </figure>
+
+          <figure class="artisan reveal" tabindex="0" data-name="Anton" data-bio="Polishing & Finish — Anton ensures every surface has a soft, warm glow.">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='320'><rect width='100%' height='100%' fill='%23fbf3f1'/><text x='50%' y='50%' font-size='16' text-anchor='middle' fill='%23d8c7be' font-family='Montserrat'>Anton</text></svg>" alt="Anton">
+            <figcaption>
+              <strong>Anton</strong>
+              <span>Finishing</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="line-illustrations">
+          <svg viewBox="0 0 800 120" class="jewel-line" aria-hidden="true">
+            <path d="M20 90 C120 20, 280 20, 380 90 C480 160, 640 160, 760 90" fill="none" stroke="#d9b37a" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer subtle">
+    <p>&copy; <span id="year">2025</span> Adorn — Crafted with Grace</p>
+  </footer>
+
+  <div class="bio-modal" id="bioModal" aria-hidden="true" role="dialog">
+    <div class="bio-inner" role="document">
+      <button class="close-bio" id="closeBio">✕</button>
+      <h3 id="bioName">Name</h3>
+      <p id="bioText">Bio</p>
+    </div>
+  </div>
+
+  <script src="our-story-script.js"></script>
+  <script src="cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+
+:root {
+  --bg-ivory: #fbf7f5;
+  --rose: #f6dfde;
+  --champagne: #e6caa3;
+  --gold: #d9b37a;
+  --gold-dark: #8a5f34;
+  --cream: #fbf7f5;
+  --muted: #c9b6b2;
+}
+body {
+  margin: 0;
+  font-family: Montserrat, system-ui, Segoe UI, Roboto, Arial;
+  background: var(--bg-ivory);
+  color: #4b403d;
+  min-height: 100vh;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28px 48px 18px 48px;
+}
+
+.product-slider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  padding: 32px 0 0 0;
+}
+.slider-inner {
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 56px;
+  align-items: center;
+  max-width: 1200px;
+  width: 100%;
+}
+.slider-image-col {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.slider-frame {
+  width: 480px;
+  height: 480px;
+  border-radius: 18px;
+  background: linear-gradient(180deg, #fff 0%, #f9f6f5 100%);
+  box-shadow: 0 30px 80px rgba(121,92,66,0.08), inset 0 -2px 12px rgba(0,0,0,0.02);
+  border: 1px solid rgba(138,95,52,0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.slider-img {
+  width: 92%;
+  height: 92%;
+  object-fit: contain;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(217,179,122,0.08);
+}
+.slider-info-col {
+  background: linear-gradient(180deg, rgba(255,255,255,0.7), rgba(255,255,255,0.5));
+  border-radius: 16px;
+  padding: 38px 32px 32px 32px;
+  box-shadow: 0 8px 32px rgba(217,179,122,0.06);
+  border: 1px solid rgba(217,179,122,0.06);
+  max-width: 420px;
+}
+.product-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 34px;
+  margin: 0 0 6px 0;
+  color: #4b403d;
+}
+.short-desc {
+  color: #7a6a66;
+  margin-top: 8px;
+}
+.price {
+  font-size: 24px;
+  color: var(--gold-dark);
+  font-weight: 700;
+  margin: 14px 0;
+}
+.specs {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 18px 0;
+  color: #7a6a66;
+}
+.specs li {
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.note {
+  font-size: 13px;
+  color: #8a776e;
+  margin-top: 18px;
+}
+.btn-emboss {
+  padding: 12px 18px;
+  border-radius: 12px;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: Montserrat, sans-serif;
+}
+.btn-emboss.primary {
+  color: var(--gold-dark);
+  background: linear-gradient(180deg,#f7e1c6,#e4c79e);
+  box-shadow: 0 6px 18px rgba(217,179,122,0.22), inset 0 -3px 0 rgba(0,0,0,0.06);
+  border: 1px solid rgba(138,95,52,0.06);
+}
+.btn-emboss.primary:active {
+  transform: translateY(1px);
+}
+.btn-ghost {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.06);
+  color: #7a6a66;
+  padding: 10px 16px;
+  border-radius: 10px;
+  margin-left: 10px;
+}
+
+/* Engraving modal styles (unchanged) */
+.modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(3,2,2,0.6);z-index:1200;padding:24px}
+.modal.open{display:flex}
+.modal-content{max-width:520px;width:100%;background:linear-gradient(180deg,#fffefc, #fff9f6);color:#3d302c;border-radius:12px;padding:22px;border:1px solid rgba(138,95,52,0.06);box-shadow:0 18px 60px rgba(0,0,0,0.6)}
+.modal h3{font-family:'Cormorant Garamond',serif;margin:0 0 12px 0;color:var(--gold-dark)}
+.modal label{display:block;font-size:13px;color:#6e5f5b;margin-bottom:6px}
+.modal input[type="text"]{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(0,0,0,0.06);font-size:15px}
+.modal .modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:14px}
+.modal .btn-emboss{font-size:15px}
+.modal .charcount{font-size:12px;color:#8b756e;margin-top:8px}
+
+@media (max-width:980px) {
+  .slider-inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .slider-frame {
+    width: 92vw;
+    height: 320px;
+    margin: 0 auto;
+  }
+  .slider-info-col {
+    max-width: 96vw;
+    margin: 0 auto;
+  }
+}

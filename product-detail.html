@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Adorn — Rose Gold Locket</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="product-detail.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="home-link" href="index.html" aria-label="Back to homepage">
+      <svg class="logo" width="56" height="56" viewBox="0 0 100 100" aria-hidden="true">
+        <circle cx="50" cy="50" r="40" fill="#f9efe6" stroke="#b48a56" stroke-width="2"/>
+        <text x="50" y="58" text-anchor="middle" font-family="'Cormorant Garamond', serif" font-size="30" fill="#8a5f34">A</text>
+      </svg>
+    </a>
+    <nav class="main-nav">
+      <a href="collections.html">Collections</a>
+      <a href="our-story.html">Our Story</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <button id="cartButton" class="cart-button" aria-label="Open cart" style="position:fixed;right:20px;top:18px;z-index:1400">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 3h2l.4 2M7 13h10l4-8H5.4" stroke="#8a5f34" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span id="cartCount" class="cart-count">0</span>
+  </button>
+
+  <main class="product-page">
+    <div class="product-detail">
+      <div class="media-col">
+        <div class="image-square">
+          <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='1200'><rect width='100%' height='100%' fill='%23f6e9e9'/><text x='50%' y='50%' font-size='36' text-anchor='middle' fill='%23d8c7be' font-family='Montserrat'>Rose Gold Locket</text></svg>" alt="Rose Gold Locket"/>
+        </div>
+      </div>
+
+      <aside class="info-col">
+        <h1 class="product-name">Rose Gold Locket</h1>
+        <p class="product-sku">SKU: AD-LOK-001</p>
+        <div class="price">$1,250</div>
+
+        <div class="badges">
+          <span class="badge">18k Rose Gold</span>
+          <span class="badge">Diamond 0.35ct</span>
+        </div>
+
+        <p class="product-desc">A polished rose-gold locket set with a bezel diamond and tiny seed pearls. Hand-finished with gentle brush strokes for a warm, heirloom patina. Includes 18" hand-linked chain.</p>
+
+        <div class="actions">
+          <button class="btn-buy" id="buyNow">Buy Now</button>
+          <button class="btn-add" id="addToCart">Add to Cart</button>
+        </div>
+
+        <div class="additional">
+          <h4>Details</h4>
+          <ul>
+            <li>Metal: 18k Rose Gold</li>
+            <li>Stone: Conflict-free Diamond</li>
+            <li>Chain: 18" hand-linked</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+
+    <div id="cartToast" class="cart-toast" aria-live="polite" hidden>Added to cart</div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Adorn — Crafted with Grace</p>
+  </footer>
+
+  <script src="product-detail.js"></script>
+  <script src="cart.js"></script>
+</body>
+</html>

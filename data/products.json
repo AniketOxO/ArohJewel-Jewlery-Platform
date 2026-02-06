@@ -1,0 +1,41 @@
+[
+  {
+    "id": "AD-LOK-001",
+    "slug": "product-rose-gold-locket.html",
+    "name": "Rose Gold Locket",
+    "category": "necklaces",
+    "price": 1250,
+    "sku": "AD-LOK-001",
+    "badges": ["18k Rose Gold", "Diamond 0.35ct"],
+    "desc": "A polished rose-gold locket set with a bezel diamond and tiny seed pearls. Hand-finished with gentle brush strokes for a warm, heirloom patina.",
+    "image": "product-rose.jpg",
+    "sizes": ["One size"],
+    "engraving": true
+  },
+  {
+    "id": "AD-PEA-002",
+    "slug": "product-heirloom-pearl-necklace.html",
+    "name": "Heirloom Pearl Necklace",
+    "category": "necklaces",
+    "price": 2850,
+    "sku": "AD-PEA-002",
+    "badges": ["Freshwater Pearls", "Hand-knotted"],
+    "desc": "A strand of luminous freshwater pearls, hand-knotted and finished with a rose-gold clasp.",
+    "image": "product-pearl.jpg",
+    "sizes": ["16\"","18\"","20\""],
+    "engraving": false
+  },
+  {
+    "id": "AD-RIN-003",
+    "slug": "product-diamond-signet-ring.html",
+    "name": "Diamond Signet Ring",
+    "category": "rings",
+    "price": 3450,
+    "sku": "AD-RIN-003",
+    "badges": ["Custom Engraving", "Conflict-free Diamond"],
+    "desc": "A modern signet with a fine pavé diamond crown — solid, customizable, and polished to a refined glow.",
+    "image": "product-signet.jpg",
+    "sizes": ["4","5","6","7","8","9"],
+    "engraving": true
+  }
+]
